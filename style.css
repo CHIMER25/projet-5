@@ -1,0 +1,22 @@
+.citation {
+  background-color: #db1e7d;
+  padding: 100px;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(11, 197, 88, 0.1);
+  font-size: 25px;
+   border-radius: 100px;
+}
+
+#bouton-citation {
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 10px 20px;
+  border-bottom: #ddd;
+  border-radius: 100px;
+  cursor: pointer;
+}
+
+#bouton-citation:hover {
+  background-color: #3e8e41;
+}
+#centre{font-weight: 100px;}
